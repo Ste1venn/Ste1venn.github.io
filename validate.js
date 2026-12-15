@@ -16,7 +16,7 @@ function readContent(path) {
   try { const d = { ...parse(m[1]) }; if (d.date instanceof Date) d.date = d.date.toISOString().slice(0,10); return { ...d, body: m[2] } } catch (e) { fail(`${path}: YAML 解析失败 ${e.message}`); return { body: '' } }
 }
 for (const file of [
-  'docs/index.html', 'docs/assets/model.glb', 'docs/assets/hero-blender.png',
+  'docs/index.html', 'docs/assets/model.glb', 'docs/assets/hero-blender.png', 'docs/assets/paper.png',
   'docs/vendor/three.module.min.js', 'docs/vendor/loaders/GLTFLoader.js', 'docs/vendor/utils/BufferGeometryUtils.js',
 ]) {
   if (!existsSync(file)) fail(`首页缺少文件 ${file}`)

@@ -6,7 +6,7 @@
 
 ## 首页与栏目
 
-3D 首页使用 [docs/index.html](docs/index.html)。替换模型和静态预览图时更新 `docs/assets/model.glb`、`docs/assets/hero-blender.png`，Blender 源文件在 `docs/blender/`，Three.js 在 `docs/vendor/`。构建时首页和运行资源会复制到 `dist/`，请保留模板里的站内导航。
+3D 首页使用 [docs/index.html](docs/index.html)。替换模型和静态预览图时更新 `docs/assets/model.glb`、`docs/assets/hero-blender.png`，纸张纹理在 `docs/assets/paper.png`，Blender 源文件在 `docs/blender/`，Three.js 在 `docs/vendor/`。构建时首页和运行资源会复制到 `dist/`，请保留模板里的站内导航。
 
 实习管线、作品、思考和关于我分别位于 `/cases/`、`/works/`、`/notes/` 和 `/about/`。原 [Javen-s-Web Pages](https://ste1venn.github.io/Javen-s-Web/) 保留，后续在本仓库更新。
 

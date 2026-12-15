@@ -12,41 +12,41 @@
 <meta property="og:image" content="https://ste1venn.github.io/assets/hero-blender.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root{--bg:#050a14;--ink:#e8f1fa;--mut:#7f95ab}
+  :root{--bg:#fff9ef;--ink:#18202b;--mut:#655d54;--cyan:#25647a}
   *{box-sizing:border-box}
   html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden;
     font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
   #gl{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
   #gl:active{cursor:grabbing}
-  body{background:radial-gradient(ellipse at 68% 48%,#163251 0%,#0a172b 34%,var(--bg) 71%)}
-  .vignette{position:fixed;inset:0;pointer-events:none;
-    background:linear-gradient(90deg,rgba(5,10,20,.78),rgba(5,10,20,.5) 30%,transparent 41%),
-               linear-gradient(0deg,rgba(5,10,20,.65),transparent 17%)}
+  .paper{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;
+    background:url('./assets/paper.png') repeat;opacity:.135}
   .ui{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vw,56px)}
   .top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
   .brand{pointer-events:auto}
-  #poster{display:none;position:fixed;inset:0;background:url('./assets/hero-blender.png?v=javen') center/cover no-repeat;
-    mask-image:radial-gradient(ellipse closest-side,#000 77%,transparent);pointer-events:none}
+  #poster{display:none;position:fixed;inset:0;background:url('./assets/hero-blender.png?v=daodun') center/cover no-repeat;
+    mask-image:linear-gradient(to bottom,transparent,#000 12% 88%,transparent),
+               linear-gradient(to right,transparent,#000 15% 85%,transparent);
+    mask-composite:intersect;pointer-events:none}
   .still #poster{display:block}
   .still #gl,.still .hint{visibility:hidden}
-  .handle{font:600 12px/1 system-ui,sans-serif;letter-spacing:.18em;color:#adc4dc;display:flex;align-items:center;gap:10px}
-  .handle::before{content:'';width:9px;height:9px;border-radius:2px;transform:rotate(12deg);background:#ff9a59}
-  h1{margin:14px 0 6px;font-size:clamp(30px,5.2vw,58px);font-weight:800;letter-spacing:-.01em;line-height:1.06}
-  h1 small{display:block;font-size:.34em;font-weight:500;letter-spacing:.14em;color:#a7c2da;margin-top:10px}
-  .tagline{margin:0;max-width:36em;color:#b9cbdd;font-size:clamp(13px,1.35vw,16px);line-height:1.7}
+  .handle{font:600 12px/1 system-ui,sans-serif;letter-spacing:.18em;color:#5c5045;display:flex;align-items:center;gap:10px}
+  .handle::before{content:'';width:9px;height:9px;border-radius:2px;transform:rotate(12deg);background:#c3642d}
+  h1{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;margin:14px 0 6px;font-size:clamp(30px,5.2vw,58px);font-weight:800;letter-spacing:-.01em;line-height:1.06}
+  h1 small{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;display:block;font-size:.34em;font-weight:500;letter-spacing:.14em;color:#534941;margin-top:10px}
+  .tagline{margin:0;max-width:36em;color:#393630;font-size:clamp(13px,1.35vw,16px);line-height:1.7}
   .pills{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
-  .pill{font-size:12px;color:#a9bbd2;display:flex;gap:7px;align-items:center}
-  .pill::before{content:'';width:4px;height:4px;background:#63bef3;border-radius:1px}
-  .pill.gold::before{background:#ff9a59}
+  .pill{font-size:12px;color:#59534c;display:flex;gap:7px;align-items:center}
+  .pill::before{content:'';width:4px;height:4px;background:#37748a;border-radius:1px}
+  .pill.gold::before{background:#c3642d}
   .nav{pointer-events:auto;display:flex;flex-direction:column;gap:10px;align-items:flex-end;font-size:13px}
-  .nav a{white-space:nowrap;color:#cfe3f5;text-decoration:none;border-bottom:1px solid rgba(207,227,245,.25);padding-bottom:2px;transition:.2s}
-  .nav a:hover{color:#fff;border-color:#63bef3}
+  .nav a{white-space:nowrap;color:#282c33;text-decoration:none;border-bottom:1px solid rgba(58,45,34,.35);padding-bottom:2px;transition:.2s}
+  .nav a:hover{color:var(--cyan);border-color:var(--cyan)}
   .bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;color:var(--mut);font-size:12px}
   .hint{font-family:ui-monospace,Menlo,monospace;letter-spacing:.06em}
   .stats{display:flex;gap:26px}
   .stats div b{display:block;color:var(--ink);font-size:16px;font-weight:700}
   @media(min-width:721px) and (min-aspect-ratio:6/5){
-    .brand{position:absolute;top:46%;transform:translateY(-50%);width:40vw;left:7.4vw}
+    .brand{position:absolute;top:49%;transform:translateY(-50%);width:40vw;left:7.4vw}
     .nav{margin-left:auto;flex-direction:row;gap:25px}
     h1{font-size:clamp(48px,6.4vw,96px);margin:20px 0 18px}
     h1 small{font-size:clamp(16px,1.62vw,25px);margin-top:15px}
@@ -54,8 +54,6 @@
   }
   @media(max-width:720px),(max-aspect-ratio:6/5){
     .stats{display:none}.ui{padding:22px}.brand{max-width:85%}
-    .vignette{background:linear-gradient(180deg,#050a14bb,transparent 41%)}
-    body{background:radial-gradient(ellipse at 50% 62%,#152f50,var(--bg) 64%)}
   }
   @media(max-width:720px){
     .brand{max-width:100%}.pill{font-size:11px;padding:0}
@@ -72,9 +70,9 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 </head>
 <body>
-<div id="poster" role="img" aria-label="Javen 的手写体 j 标记"></div>
-<canvas id="gl" aria-label="可旋转的 Javen 手写体 j 标记"></canvas>
-<div class="vignette"></div>
+<canvas id="gl" aria-label="可旋转的水彩手绘「我的刀盾」小狗"></canvas>
+<div class="paper"></div>
+<div id="poster" role="img" aria-label="水彩手绘「我的刀盾」小狗"></div>
 <div class="ui">
   <div class="top">
     <div class="brand">
@@ -112,78 +110,45 @@ const canvas = document.getElementById('gl');
 const root = new THREE.Group();
 const narrow = matchMedia('(max-width:720px),(max-aspect-ratio:6/5)');
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
-const camera = new THREE.PerspectiveCamera(24,1,.1,100);
+const camera = new THREE.OrthographicCamera(-1,1,1,-1,.1,40);
+camera.position.z = 12;
 const scene = new THREE.Scene();
 scene.add(root);
-let renderer, distance;
-
+let renderer;
 function resize(){
   const width = innerWidth, height = innerHeight;
   const compact = narrow.matches;
-  const scale = compact ? Math.min(width/5.3,height/9.2) : Math.min(width/9.6,height/6.08);
-  const x = compact ? .50 : .68, y = compact ? .615 : .51;
-  // The poster's orthographic camera spans 10.35 Blender units.
+  const scale = compact ? Math.min(width/6.86,height/8.6) : Math.min(width/12.1,height/5.75);
+  const x = compact ? .5 : .707, y = compact ? .60 : .50;
+  // Match the orthographic camera used for the printed version.
   const poster = document.getElementById('poster');
-  poster.style.width = scale*10.35+'px';
-  poster.style.height = scale*5.175+'px';
-  poster.style.left = width*x-scale*5.175+'px';
-  poster.style.top = height*y-scale*2.5875+'px';
+  poster.style.width = scale*9.22+'px';
+  poster.style.height = scale*4.61+'px';
+  poster.style.left = width*x-scale*4.61+'px';
+  poster.style.top = height*y-scale*2.305+'px';
   if (!renderer) return;
-  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setPixelRatio(Math.min(2,Math.max(devicePixelRatio,1.35)));
   renderer.setSize(width,height);
-  distance = height/(2*scale*Math.tan(THREE.MathUtils.degToRad(camera.fov/2)));
-  camera.far = distance+25;
-  camera.setViewOffset(width,height,width*(.5-x),height*(.5-y),width,height);
+  camera.left = .046-width*x/scale;
+  camera.right = .046+width*(1-x)/scale;
+  camera.top = .16+height*y/scale;
+  camera.bottom = .16-height*(1-y)/scale;
+  camera.updateProjectionMatrix();
 }
 addEventListener('resize',resize);
-
-// Recreate the Blender studio's softboxes in the reflection map. The room
-// only lights the monogram, leaving the page background transparent.
-function lightStudio(){
-  const studio = new THREE.Scene();
-  studio.background = new THREE.Color(.055,.085,.16);
-  const panel = new THREE.PlaneGeometry();
-  function softbox(x,y,z,w,h,r,g,b){
-    const lamp = new THREE.Mesh(panel,new THREE.MeshBasicMaterial({
-      color:new THREE.Color(r,g,b),side:THREE.DoubleSide
-    }));
-    lamp.position.set(x,y,z);
-    lamp.lookAt(0,0,0);
-    lamp.scale.set(w,h,1);
-    studio.add(lamp);
-  }
-  softbox(-3,5,4,5,3,6.2,7,8);
-  softbox(-3,1.6,-2,3,4,.4,3.8,7.5);
-  softbox(4,-.4,-1,1.4,5,7,3.4,1.7);
-  softbox(1,-5,.5,4,.9,.7,2.4,6);
-  softbox(5,2,3,.4,5,5,6,7);
-  const pmrem = new THREE.PMREMGenerator(renderer);
-  scene.environment = pmrem.fromScene(studio,.02).texture;
-  pmrem.dispose();
-  panel.dispose();
-  studio.children.forEach(child=>child.material.dispose());
-  scene.add(new THREE.HemisphereLight(0xe5f2ff,0x7894c4,.52));
-  const key = new THREE.DirectionalLight(0xfff4ea,1.2);
-  key.position.set(-3,5,4);
-  scene.add(key);
-}
 
 async function start(){
   try {
     const {GLTFLoader} = await import('./vendor/loaders/GLTFLoader.js');
-    const {scene:model} = await new GLTFLoader().loadAsync('./assets/model.glb?v=javen');
-    const accent = model.getObjectByName('Accent');
-    accent?.material?.emissive?.setRGB(.37,.077,.01);
+    const {scene:model} = await new GLTFLoader().loadAsync('./assets/model.glb?v=daodun');
+    if (!model.getObjectByName('Doudou')) throw new Error('Missing dog');
     renderer = new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.08;
     resize();
-    lightStudio();
     root.add(model);
     canvas.dataset.scene = 'blender';
     tick();
   } catch (error) {
-    console.warn('Using the rendered monogram',error);
+    console.warn('Using the printed illustration',error);
     resize();
     document.body.classList.add('still');
     canvas.dataset.scene = 'poster';
@@ -218,11 +183,12 @@ function tick(){
   const dt = Math.min(clock.getDelta(),.1);
   if (!dragging && !reduced.matches) phase += dt;
   const damp = THREE.MathUtils.damp;
-  root.rotation.x = damp(root.rotation.x,tx+Math.sin(phase*.25)*.045+pointer.y*.19,7,dt);
-  root.rotation.y = damp(root.rotation.y,ty+Math.sin(phase*.39)*.19+pointer.x*.28,7,dt);
-  root.position.y = Math.sin(phase*.68)*.042;
+  root.rotation.x = damp(root.rotation.x,tx+Math.sin(phase*.53)*.025+pointer.y*.094,7,dt);
+  root.rotation.y = damp(root.rotation.y,ty+Math.sin(phase*.52)*.104+pointer.x*.148,7,dt);
+  const breath = Math.sin(phase*1.9);
+  root.position.y = .014*breath;
   currentZoom = damp(currentZoom,zoom,8,dt);
-  camera.position.z = distance*currentZoom;
+  root.scale.set(1,1+.011*breath,1).divideScalar(currentZoom);
   renderer.render(scene,camera);
   requestAnimationFrame(tick);
 }
