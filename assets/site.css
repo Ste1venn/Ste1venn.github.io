@@ -41,7 +41,7 @@ header, nav, footer, .brand, .foot-links, .actions, .section-title, .reading, .b
 .external, footer a, .description h3 { display: flex; align-items: center }
 header, footer, .section-title, .more, .description h3 { justify-content: space-between }
 header { height: 98px }
-.brand { gap: 9px; font: 700 18px/1.4 var(--serif); letter-spacing: .04em; color: var(--ink) }
+.brand { font: 700 18px/1.4 var(--serif); letter-spacing: .04em; color: var(--ink) }
 .home .brand { text-transform: uppercase; letter-spacing: .09em; font-size: 16px }
 nav { gap: clamp(20px, 3vw, 44px); font-size: 15px }
 nav a { padding: 8px 0 }
@@ -304,8 +304,7 @@ aside h2, .evidence h2 { font-size: 22px; margin-bottom: 10px }
 }
 @media (max-width: 680px) {
   header { height: 74px }
-  .brand, .home .brand { font-size: 15px; gap: 6px }
-  .brand img { width: 19px }
+  .brand, .home .brand { font-size: 15px }
   nav { gap: 16px; font-size: 14px }
   .hero { padding-top: 106px; gap: 30px }
   .eyebrow { font-size: clamp(12px, 3.2vw, 14px); letter-spacing: 0 }

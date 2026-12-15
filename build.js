@@ -131,7 +131,7 @@ function layout(title, description, base, content, path = '', ogImage = `${siteU
 </head>
 <body id="top"${home ? ' class="home"' : ''}>
   <header class="wrap">
-    <a class="brand" href="${base}"><img src="${base}assets/mark.svg" alt="" width="22" height="22">${name}</a>
+    <a class="brand" href="${base}">${name}</a>
     ${home ? '' : navigation(false, path)}
   </header>
   <main class="wrap">${content}</main>
