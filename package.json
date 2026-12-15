@@ -1,0 +1,14 @@
+{
+  "name": "javen-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "og": "node scripts/make-og.mjs",
+    "preview": "node validate.js && npm run build && python3 -m http.server 4173 -b 127.0.0.1 -d dist"
+  },
+  "dependencies": {
+    "marked": "^18.4.1",
+    "yaml": "^2.9.1"
+  }
+}

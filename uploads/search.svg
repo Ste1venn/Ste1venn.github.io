@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400">
+<rect width="660" height="400" fill="#f5f5f5"/>
+<rect x="80" y="120" width="230" height="44" rx="6" fill="#fff" stroke="#181818" stroke-width="1.4"/>
+<text x="195" y="149" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#181818" text-anchor="middle">我适合吗？</text>
+<path d="M310 142h44" stroke="#181818" stroke-width="1.6"/>
+<rect x="362" y="120" width="180" height="44" rx="6" fill="#181818"/>
+<text x="452" y="149" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">项目介绍</text>
+<rect x="80" y="200" width="230" height="44" rx="6" fill="#fff" stroke="#181818" stroke-width="1.4"/>
+<text x="195" y="229" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#181818" text-anchor="middle">材料要交什么？</text>
+<path d="M310 222h44" stroke="#181818" stroke-width="1.6"/>
+<rect x="362" y="200" width="180" height="44" rx="6" fill="#181818"/>
+<text x="452" y="229" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">常见问题</text>
+<rect x="80" y="280" width="230" height="44" rx="6" fill="#fff" stroke="#181818" stroke-width="1.4"/>
+<text x="195" y="309" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#181818" text-anchor="middle">现在去哪儿申请？</text>
+<path d="M310 302h44" stroke="#181818" stroke-width="1.6"/>
+<rect x="362" y="280" width="180" height="44" rx="6" fill="#181818"/>
+<text x="452" y="309" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">申请说明</text>
+<text x="330" y="368" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#555" text-anchor="middle">三种问法，各有一个明确落点；关掉脚本也能读到要求</text>
+<text x="330" y="389" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">往期页面留着，过期入口收回</text></svg>

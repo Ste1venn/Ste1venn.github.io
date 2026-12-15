@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400">
+<rect width="660" height="400" fill="#f5f5f5"/>
+<rect x="90" y="120" width="170" height="74" rx="6" fill="#fff" stroke="#181818" stroke-width="1.6"/>
+<rect x="90" y="206" width="170" height="74" rx="6" fill="#fff" stroke="#181818" stroke-width="1.6"/>
+<text x="175" y="163" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#181818" text-anchor="middle">九月报名表</text>
+<text x="175" y="190" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="middle">第一次申请</text>
+<text x="175" y="249" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#181818" text-anchor="middle">十一月再次申请</text>
+<text x="175" y="276" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="middle">带着新作品</text>
+<path d="M260 157h70M260 243h70M330 157v86" stroke="#181818" stroke-width="1.6" fill="none"/>
+<circle cx="330" cy="200" r="26" fill="#181818"/>
+<text x="330" y="206" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#fff" text-anchor="middle" font-weight="600">同一人</text>
+<path d="M356 200h60" stroke="#181818" stroke-width="1.6"/>
+<rect x="416" y="150" width="150" height="36" rx="4" fill="#181818"/>
+<text x="491" y="174" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="600">个人页</text>
+<rect x="416" y="214" width="70" height="30" rx="4" fill="#fff" stroke="#181818"/>
+<text x="451" y="235" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#181818" text-anchor="middle">事件</text>
+<rect x="496" y="214" width="70" height="30" rx="4" fill="#fff" stroke="#181818"/>
+<text x="531" y="235" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#181818" text-anchor="middle">判断</text></svg>
