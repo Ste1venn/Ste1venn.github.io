@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400">
-<rect width="660" height="400" fill="#f5f5f5"/>
-<rect x="80" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<rect x="142" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<rect x="204" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<rect x="266" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<rect x="328" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<rect x="390" y="150" width="52" height="44" rx="4" fill="#fff" stroke="#181818" stroke-width="1.4"/>
-<text x="110" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">第一页 · 4 条</text>
-<text x="350" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">第二页 · 3 条</text>
-<rect x="452" y="150" width="58" height="44" rx="4" fill="none" stroke="#181818" stroke-width="1.4" stroke-dasharray="6 5"/>
-<text x="481" y="179" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#181818" text-anchor="middle">?</text>
-<path d="M80 212h430" stroke="#cfcfcf" stroke-width="2"/>
-<text x="295" y="242" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#555" text-anchor="middle">读不全：整轮停下，保留原日历，不清理</text>
-<rect x="150" y="266" width="160" height="40" rx="4" fill="#181818"/>
-<text x="230" y="292" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#fff" text-anchor="middle">预约甲 · 已改期</text>
-<rect x="350" y="266" width="160" height="40" rx="4" fill="#fff" stroke="#181818"/>
-<text x="430" y="292" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#181818" text-anchor="middle">预约乙 · 同机构同时间</text>
-<path d="M230 306v14M430 306v14" stroke="#181818" stroke-width="1.4"/>
-<text x="330" y="338" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">两条不同预约，拆开，不复用同一条日程</text></svg>
+<rect width="660" height="400" fill="#f3eadb"/>
+<rect x="80" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<rect x="142" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<rect x="204" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<rect x="266" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<rect x="328" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<rect x="390" y="150" width="52" height="44" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.5"/>
+<text x="110" y="138" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">第一页 · 4 条</text>
+<text x="350" y="138" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">第二页 · 3 条</text>
+<rect x="452" y="150" width="58" height="44" rx="4" fill="none" stroke="#c3642d" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="481" y="179" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="18" fill="#18202b" text-anchor="middle">?</text>
+<path d="M80 212h430" stroke="#ebe0cd" stroke-width="2"/>
+<text x="295" y="242" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="14" fill="#655d54" text-anchor="middle">读不全：整轮停下，保留原日历，不清理</text>
+<rect x="150" y="266" width="160" height="40" rx="4" fill="#18202b"/>
+<text x="230" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="14" fill="#faf4e8" text-anchor="middle">预约甲 · 已改期</text>
+<rect x="350" y="266" width="160" height="40" rx="4" fill="#faf4e8" stroke="#18202b" stroke-width="1.6"/>
+<text x="430" y="292" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="14" fill="#18202b" text-anchor="middle">预约乙 · 同机构同时间</text>
+<path d="M230 306v14M430 306v14" stroke="#c3642d" stroke-width="1.5"/>
+<text x="330" y="338" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">两条不同预约，拆开，不复用同一条日程</text></svg>

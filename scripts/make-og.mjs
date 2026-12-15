@@ -29,7 +29,7 @@ try {
     if (!cover || !cover.toLowerCase().endsWith('.svg')) continue
     const slug = file.slice(0, -3)
     const svg = readFileSync(cover.replace(/^\//, ''), 'utf8')
-    const html = `<!doctype html><meta charset="utf-8"><style>html,body{margin:0;width:1200px;height:630px;background:#f5f5f5}svg{width:1200px;height:630px;display:block}</style>${svg}`
+    const html = `<!doctype html><meta charset="utf-8"><style>html,body{margin:0;width:1200px;height:630px;background:#f3eadb}svg{width:1200px;height:630px;display:block}</style>${svg}`
     const htmlPath = `${tmp}/${slug}.html`
     const pngPath = `assets/og/${slug}.png`
     writeFileSync(htmlPath, html)

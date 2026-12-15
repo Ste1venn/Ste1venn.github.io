@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.js",
+    "postbuild": "node scripts/check-output.mjs",
     "og": "node scripts/make-og.mjs",
     "preview": "node validate.js && npm run build && python3 -m http.server 4173 -b 127.0.0.1 -d dist"
   },

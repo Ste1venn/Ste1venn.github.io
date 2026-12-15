@@ -6,7 +6,7 @@
 
 ## 首页与栏目
 
-3D 首页使用 [docs/index.html](docs/index.html)。替换模型和静态预览图时更新 `docs/assets/model.glb`、`docs/assets/hero-blender.png`，纸张纹理在 `docs/assets/paper.png`，Blender 源文件在 `docs/blender/`，Three.js 在 `docs/vendor/`。构建时首页和运行资源会复制到 `dist/`，请保留模板里的站内导航。
+首页和各栏目由 [build.js](build.js) 共用模板从 Markdown 生成，滚动导航和 3D 交互在 [assets/home.js](assets/home.js)。替换模型和静态预览图时更新 `docs/assets/model.glb`、`docs/assets/hero-blender.png`，纸张纹理在 `docs/assets/paper.png`，Blender 源文件在 `docs/blender/`，Three.js 在 `docs/vendor/`。构建时运行资源会复制到 `dist/`，Blender 源文件留在仓库。
 
 实习管线、作品、思考和关于我分别位于 `/cases/`、`/works/`、`/notes/` 和 `/about/`。原 [Javen-s-Web Pages](https://ste1venn.github.io/Javen-s-Web/) 保留，后续在本仓库更新。
 
@@ -78,4 +78,4 @@ order: 5
 
 ## 本地预览
 
-安装 Node.js 22+ 和 Python 3，运行 `npm ci` 后执行 `npm run preview`（自带 `node validate.js` 校验与构建），打开 http://127.0.0.1:4173/ 。只改内容时也可以先跑 `node validate.js` 再 `npm run build` 并刷新页面。构建会重新生成 `dist/`，请直接编辑 `content/` 中的内容。
+安装 Node.js 22+ 和 Python 3，运行 `npm ci` 后执行 `npm run preview`（自带 `node validate.js` 校验与构建），打开 http://127.0.0.1:4173/ 。只改内容时也可以先跑 `node validate.js` 再 `npm run build` 并刷新页面。`npm run build` 会重新生成 `dist/` 并自动检查站内链接、资源、canonical、OpenGraph 和 sitemap。请直接编辑 `content/` 中的内容。

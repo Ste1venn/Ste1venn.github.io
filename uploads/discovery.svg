@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400">
-<rect width="660" height="400" fill="#f5f5f5"/>
-<rect x="70" y="150" width="170" height="100" rx="6" fill="#fff" stroke="#181818" stroke-width="1.6"/>
-<text x="155" y="195" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#181818" text-anchor="middle" font-weight="600">候选名单</text>
-<text x="155" y="222" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="middle">10 人检索命中</text>
-<path d="M240 200h44" stroke="#181818" stroke-width="1.8"/>
-<rect x="292" y="128" width="96" height="144" rx="6" fill="#181818"/>
-<text x="340" y="192" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">查重</text>
-<text x="340" y="220" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#bbb" text-anchor="middle">闸门</text>
-<path d="M388 200h44" stroke="#181818" stroke-width="1.8"/>
-<rect x="440" y="150" width="150" height="100" rx="6" fill="#fff" stroke="#181818" stroke-width="1.6"/>
-<text x="515" y="195" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" fill="#181818" text-anchor="middle" font-weight="600">返回名单</text>
-<text x="515" y="222" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="middle">6 人 · 已排除 4 条</text>
-<text x="340" y="312" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#555" text-anchor="middle">名单出来之前先检查，不等发信那一刻</text>
-<text x="340" y="340" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">挡住的是地址不是人：同址不同成员仍分开看</text></svg>
+<rect width="660" height="400" fill="#f3eadb"/>
+<rect x="70" y="150" width="170" height="100" rx="6" fill="#faf4e8" stroke="#18202b" stroke-width="1.6"/>
+<text x="155" y="195" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="17" fill="#18202b" text-anchor="middle" font-weight="600">候选名单</text>
+<text x="155" y="222" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">10 人检索命中</text>
+<path d="M240 200h44" stroke="#c3642d" stroke-width="1.8"/>
+<rect x="292" y="128" width="96" height="144" rx="6" fill="#ebe0cd" stroke="#7c634b" stroke-width="1.6"/>
+<text x="340" y="192" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="17" fill="#18202b" text-anchor="middle" font-weight="600">查重</text>
+<text x="340" y="220" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">闸门</text>
+<path d="M388 200h44" stroke="#c3642d" stroke-width="1.8"/>
+<rect x="440" y="150" width="150" height="100" rx="6" fill="#18202b" stroke="#18202b" stroke-width="1.6"/>
+<text x="515" y="195" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="17" fill="#faf4e8" text-anchor="middle" font-weight="600">返回名单</text>
+<text x="515" y="222" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#faf4e8" text-anchor="middle">6 人 · 已排除 4 条</text>
+<text x="340" y="312" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="14" fill="#655d54" text-anchor="middle">名单出来之前先检查，不等发信那一刻</text>
+<text x="340" y="340" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="13" fill="#655d54" text-anchor="middle">挡住的是地址不是人：同址不同成员仍分开看</text></svg>

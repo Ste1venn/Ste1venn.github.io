@@ -100,3 +100,13 @@ function capacity() {
 }
 
 ;({ counts, orders, threshold, capacity })[root.dataset.demo]?.()
+
+const slider = root.querySelector('input[type=range]')
+if (slider) {
+  const paint = () => {
+    const fraction = (slider.valueAsNumber - Number(slider.min)) / (slider.max - slider.min)
+    slider.style.setProperty('--value', fraction * 100 + '%')
+  }
+  slider.addEventListener('input', paint)
+  paint()
+}
